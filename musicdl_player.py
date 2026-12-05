@@ -355,7 +355,7 @@ def main():
     import click
     
     @click.command()
-    @click.version_option()
+    @click.version_option('1.0.0')
     @click.option('-k', '--keyword', default=None, help='搜索关键词')
     @click.option('-p', '--playlist-url', default=None, help='歌单 URL')
     @click.option('-m', '--music-sources', default=None, help='音乐源 (逗号分隔)')

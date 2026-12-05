@@ -23,8 +23,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 def main():
     try:
-        from musicdl_player import MusicClientCMD
-        MusicClientCMD()
+        from musicdl_player import main as player_main
+        player_main()
     except ImportError as e:
         print(f"❌ 导入失败: {e}")
         print("\n请确保 musicdl 包已正确安装:")
